@@ -1,0 +1,1116 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Рамазан Күнделігі 2026 - Қонысбай</title>
+    <style>
+        :root {
+            --primary: #0f4c3a; /* Негізгі Изумруд */
+            --secondary: #c5a059; /* Алтын */
+            --bg-color: #f4f7f6;
+            --card-bg: #ffffff;
+            --text-dark: #2c3e50;
+            --text-light: #596b78;
+            --accent-glow: rgba(197, 160, 89, 0.2);
+        }
+
+        /* ҚАДІР ТҮНІ ТЕМАСЫ (26-күн) */
+        body.laylat-theme {
+            --primary: #1a237e; /* Түнгі көк */
+            --secondary: #ffd700; /* Жарқын алтын */
+            --bg-color: #0d1b2a;
+            --card-bg: #1b263b;
+            --text-dark: #e0e1dd;
+            --text-light: #a6a8a0;
+            --accent-glow: rgba(255, 215, 0, 0.4);
+            background-image: radial-gradient(white, rgba(255,255,255,.2) 2px, transparent 3px),
+            radial-gradient(white, rgba(255,255,255,.15) 1px, transparent 2px),
+            radial-gradient(white, rgba(255,255,255,.1) 2px, transparent 3px);
+            background-size: 550px 550px, 350px 350px, 250px 250px;
+            background-position: 0 0, 40px 60px, 130px 270px;
+            animation: stars 20s linear infinite;
+        }
+
+        /* АЙТ МЕРЕКЕСІ ТЕМАСЫ (29-күн) */
+        body.eid-theme {
+            --primary: #2e7d32; /* Ашық мерекелік жасыл */
+            --secondary: #ff6f00; /* Қызғылт сары */
+            --bg-color: #e8f5e9;
+            --card-bg: #ffffff;
+            --text-dark: #1b5e20;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%232e7d32' fill-opacity='0.1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        @keyframes stars {
+            from { background-position: 0 0, 40px 60px, 130px 270px; }
+            to { background-position: 550px 550px, 390px 410px, 380px 520px; }
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+            color: var(--text-dark);
+            transition: background 0.5s ease, color 0.5s ease;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%230f4c3a' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(135deg, var(--primary), #1a6b54);
+            color: white;
+            padding: 25px 20px 45px;
+            text-align: center;
+            border-bottom-left-radius: 30px;
+            border-bottom-right-radius: 30px;
+            box-shadow: 0 10px 20px rgba(0,0,0, 0.2);
+            transition: background 0.5s ease;
+        }
+
+        header h1 { margin: 0; font-size: 1.6rem; font-weight: 700; letter-spacing: 0.5px; }
+        header p { margin: 5px 0 0; font-size: 0.9rem; opacity: 0.9; }
+
+        /* CONTAINER */
+        .container {
+            max-width: 500px;
+            margin: -35px auto 20px;
+            padding: 0 15px;
+            position: relative;
+            z-index: 10;
+        }
+
+        /* NAVIGATION */
+        .nav-bar {
+            background: var(--card-bg);
+            padding: 8px 12px;
+            border-radius: 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            margin-bottom: 20px;
+            transition: background 0.5s ease;
+        }
+
+        .nav-btn {
+            background: var(--primary);
+            color: white;
+            border: none;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .nav-btn:active { transform: scale(0.9); }
+        .nav-btn:disabled { background: #d1d5db; opacity: 0.7; }
+        
+        #dayTitle { font-weight: 700; color: var(--primary); font-size: 1rem; }
+
+        /* CARD */
+        .card {
+            background: var(--card-bg);
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.05);
+            margin-bottom: 20px;
+            border-top: 4px solid var(--secondary);
+            animation: slideUp 0.4s ease-out;
+            transition: background 0.5s ease;
+        }
+
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .date-text {
+            text-align: center;
+            color: var(--text-light);
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+            font-weight: 500;
+        }
+
+        /* TIMING GRID */
+        .timing-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .time-box {
+            background: rgba(var(--primary), 0.05); /* Dynamic opacity */
+            background-color: var(--bg-color); /* Fallback */
+            padding: 10px;
+            border-radius: 15px;
+            text-align: center;
+            border: 1px solid rgba(0,0,0,0.05);
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.2s;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 90px;
+        }
+
+        .time-box:active { transform: scale(0.96); }
+        .time-box:hover { border-color: var(--primary); box-shadow: 0 0 10px var(--accent-glow); }
+
+        .time-label {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: var(--text-light);
+            margin-bottom: 2px;
+            white-space: nowrap; 
+        }
+        
+        .time-sublabel {
+            font-size: 0.65rem;
+            color: var(--secondary);
+            font-weight: bold;
+            margin-top: 2px;
+        }
+
+        .time-value {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--primary);
+            line-height: 1.1;
+            margin: 2px 0;
+            text-shadow: 0 0 1px rgba(0,0,0,0.1);
+        }
+
+        .tap-icon {
+            position: absolute;
+            top: 6px;
+            right: 6px;
+            width: 14px;
+            height: 14px;
+            opacity: 0.3;
+            color: var(--primary);
+        }
+
+        /* SECTIONS */
+        .section { margin-bottom: 25px; }
+        .section-header { display: flex; align-items: center; margin-bottom: 10px; }
+        .section-icon { width: 20px; height: 20px; margin-right: 8px; fill: var(--secondary); }
+        .section-title { font-size: 0.85rem; font-weight: 700; color: var(--secondary); text-transform: uppercase; }
+
+        /* ALLAH NAME */
+        .allah-box {
+            text-align: center;
+            background: linear-gradient(to right, rgba(0,0,0,0.02), rgba(0,0,0,0.05));
+            padding: 15px;
+            border-radius: 15px;
+            border: 1px dashed var(--secondary);
+        }
+        .allah-arabic { 
+            font-family: "Scheherazade New", serif; 
+            font-size: 2.2rem; 
+            color: var(--primary); 
+            line-height: 1.2;
+            margin-bottom: 5px; 
+            text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .allah-kazakh { font-weight: bold; color: var(--text-dark); margin-bottom: 5px; }
+        .allah-desc { font-size: 0.9rem; color: var(--text-light); font-style: italic; }
+
+        /* CONTENT BOXES (Clickable) */
+        .content-box {
+            background-color: var(--bg-color); /* Matches theme */
+            border-radius: 12px;
+            padding: 15px;
+            border-left: 3px solid var(--secondary);
+            position: relative;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .content-box:hover { box-shadow: 0 5px 15px rgba(0,0,0,0.1); transform: translateY(-2px); }
+
+        /* "Толығырақ" hint */
+        .read-more-hint {
+            font-size: 0.7rem;
+            color: var(--secondary);
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            margin-top: 8px;
+            font-weight: 600;
+        }
+
+        .quote-box {
+            background-color: var(--primary);
+            color: white;
+            border-radius: 12px;
+            padding: 15px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            cursor: pointer;
+            transition: 0.3s;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+        .quote-box:hover { transform: translateY(-2px); filter: brightness(1.1); }
+
+        .content-title { font-weight: 700; color: var(--primary); font-size: 0.95rem; display: block; margin-bottom: 5px; }
+        .content-text { font-size: 0.95rem; line-height: 1.6; margin-bottom: 5px; display: block; color: var(--text-dark); }
+        .quote-text { font-style: italic; font-size: 0.95rem; line-height: 1.6; color: rgba(255,255,255,0.95); margin-bottom: 5px; display: block;}
+
+        /* ACTIONS & ICONS */
+        .actions-row {
+            display: flex;
+            justify-content: flex-end;
+            gap: 12px;
+            margin-top: 5px;
+            padding-top: 5px;
+            border-top: 1px solid rgba(0,0,0,0.05);
+        }
+        
+        .icon-btn {
+            background: var(--card-bg);
+            border: 1px solid var(--text-light);
+            color: var(--primary);
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: 0.2s;
+            text-decoration: none;
+            opacity: 0.8;
+        }
+        .icon-btn:hover { background: var(--secondary); color: white; border-color: var(--secondary); opacity: 1; }
+        .icon-btn svg { width: 18px; height: 18px; }
+
+        .quote-actions {
+            display: flex;
+            justify-content: flex-end;
+            margin-top: 5px;
+        }
+
+        .icon-btn-white {
+            background: rgba(255,255,255,0.2);
+            color: white;
+            border: none;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        .icon-btn-white:hover { background: rgba(255,255,255,0.4); }
+
+        /* FOOTER LINK */
+        .footer-credit {
+            text-align: center;
+            margin-top: 30px;
+            padding-bottom: 20px;
+        }
+        .dev-link {
+            text-decoration: none;
+            color: var(--text-light);
+            font-size: 0.75rem; 
+            font-weight: 500;
+            opacity: 0.7;
+            transition: 0.2s;
+        }
+        .dev-link:hover { opacity: 1; color: var(--primary); }
+
+        /* MODAL */
+        .modal-overlay {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0,0,0,0.7); display: flex; align-items: center; justify-content: center;
+            z-index: 1000; opacity: 0; visibility: hidden; transition: 0.3s; backdrop-filter: blur(5px);
+        }
+        .modal-overlay.active { opacity: 1; visibility: visible; }
+        
+        .modal-card {
+            background: var(--card-bg); 
+            width: 85%; max-width: 400px; 
+            border-radius: 20px; 
+            padding: 25px;
+            text-align: center; 
+            transform: scale(0.8); 
+            transition: 0.3s; 
+            position: relative;
+            max-height: 80vh;
+            overflow-y: auto;
+            color: var(--text-dark);
+            border: 2px solid var(--secondary);
+        }
+        
+        body.laylat-theme .modal-card { border-color: #ffd700; box-shadow: 0 0 20px rgba(255, 215, 0, 0.2); }
+
+        .modal-overlay.active .modal-card { transform: scale(1); }
+        
+        .modal-icon {
+            width: 50px; height: 50px; background: var(--bg-color); border-radius: 50%;
+            display: flex; align-items: center; justify-content: center; margin: -50px auto 15px;
+            border: 4px solid var(--card-bg); color: var(--primary);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        
+        .modal-title { font-size: 1.1rem; color: var(--primary); margin-bottom: 15px; font-weight: bold; }
+        .modal-arabic { font-family: "Scheherazade New", serif; font-size: 1.4rem; color: var(--text-dark); margin-bottom: 10px; line-height: 1.4; }
+        .modal-text { font-size: 0.95rem; color: var(--text-dark); margin-bottom: 20px; line-height: 1.6; text-align: left; background: rgba(0,0,0,0.03); padding: 10px; border-radius: 10px;}
+        .modal-explanation { font-size: 0.9rem; color: var(--text-light); margin-bottom: 20px; line-height: 1.5; font-style: italic; border-left: 2px solid var(--secondary); padding-left: 10px; text-align: left; }
+        
+        .close-btn { background: var(--primary); color: white; border: none; padding: 10px 20px; border-radius: 25px; font-weight: bold; cursor: pointer; width: 100%; box-shadow: 0 4px 10px rgba(0,0,0,0.2); }
+
+        /* TOAST */
+        #toast {
+            visibility: hidden; min-width: 200px; background-color: #333; color: #fff;
+            text-align: center; border-radius: 50px; padding: 10px; position: fixed; z-index: 2000;
+            left: 50%; bottom: 30px; transform: translateX(-50%); font-size: 0.85rem;
+        }
+        #toast.show { visibility: visible; animation: fadein 0.5s, fadeout 0.5s 2.5s; }
+        @keyframes fadein { from {bottom: 0; opacity: 0;} to {bottom: 30px; opacity: 1;} }
+        @keyframes fadeout { from {bottom: 30px; opacity: 1;} to {bottom: 0; opacity: 0;} }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <h1 id="appTitle">Рамазан 2026</h1>
+    <p>Қонысбай ауылы | 1447 һижри</p>
+</header>
+
+<div class="container">
+    <div class="nav-bar">
+        <button class="nav-btn" id="prevBtn" onclick="changeDay(-1)">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+        </button>
+        <span id="dayTitle">1-күн</span>
+        <button class="nav-btn" id="nextBtn" onclick="changeDay(1)">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </button>
+    </div>
+
+    <div id="cardContent"></div>
+    
+    <div style="text-align: center; margin-top: 15px; color: var(--text-light); font-size: 0.8rem; font-weight: bold;">
+        Пітір садақа: 735 ₸
+    </div>
+
+    <div class="footer-credit">
+        <a href="https://t.me/mirasqanatuly" target="_blank" class="dev-link">@mirasqanatuly</a>
+    </div>
+</div>
+
+<!-- MODAL POPUP -->
+<div id="modalOverlay" class="modal-overlay" onclick="closeModal()">
+    <div class="modal-card" onclick="event.stopPropagation()">
+        <div class="modal-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+        </div>
+        <h3 id="modalTitle" class="modal-title"></h3>
+        <p id="modalArabic" class="modal-arabic"></p>
+        <p id="modalText" class="modal-text"></p>
+        <div id="modalExplanation" class="modal-explanation"></div>
+        <button class="close-btn" onclick="closeModal()">Жабу</button>
+    </div>
+</div>
+
+<div id="toast">Мәтін көшірілді!</div>
+
+<script>
+    // Тұрақты дұғалар
+    const SUHUR_DUA = {
+        title: "Ауыз бекіту (Сәресі) дұғасы",
+        arabic: "نَوَيْتُ أَنْ أَصُومَ صَوْمَ شَهْرِ رَمَضَانَ مِنَ الْفَجْرِ إِلَى الْمَغْرِبِ خَالِصًا لِلَّهِ تَعَالَى",
+        kazakh: "Алла ризалығы үшін таң атқаннан күн батқанға дейін Рамазан айының оразасын ұстауға ниет еттім.",
+        explanation: "Бұл дұға – ниет ету. Оразаның ең басты шарты – ниет. Сіз таңертең тұрып, Алла разылығы үшін аш жүруге іштей шешім қабылдайсыз. Бұл дұғаны дауыстап айту шарт емес, бірақ сүннет."
+    };
+
+    const IFTAR_DUA = {
+        title: "Ауыз ашар (Ифтар) дұғасы",
+        arabic: "اللَّهُمَّ لَكَ صُمْتُ وَ بِكَ آمَنْتُ وَ عَلَيْكَ تَوَكَّلْتُ وَ عَلَى رِزْقِكَ أَفْطَرْتُ فَاغْفِرْ لِي يَا غَفَّارُ مَا قَدَّمْتُ وَ مَا أَخَّرْتُ",
+        kazakh: "Иә, Алла! Сенің ризалығың үшін ораза ұстадым, Саған иман келтірдім, Саған тәуекел еттім, Сен берген ризықпен ауыз аштым. Менің өткен және келешек күнәларымды кешіре гөр!",
+        explanation: "Ауыз ашарда оқылатын бұл дұға – шүкіршілік пен жалбарынудың көрінісі. Сіз күні бойы Алланың әмірін орындап, енді Оның берген ризығымен нәр татып тұрсыз. Бұл сәтте тіленген дұға қайтарылмайды."
+    };
+
+    // ДЕРЕКТЕР БАЗАСЫ (ТОЛЫҚТЫРЫЛҒАН)
+    const ramadanData = [
+        {
+            day: 1,
+            date: "19 Ақпан, Бейсенбі",
+            suhur: "05:57",
+            iftar: "17:46",
+            allahName: "الرَّحْمَٰنُ",
+            allahNameKz: "Әр-Рахман (Аса Қамқор)",
+            allahMeaning: "Бұл дүниеде барлық жаратылысқа (момынға да, кәпірге де) ризық беруші, мейірімді.",
+            quranTitle: "Ниет ету",
+            quranText: "Оразаның басты шарты - ниет. Жүрекпен бекіту жеткілікті. «Бисмиллә» деп бастаңыз.",
+            quranExplanation: "Ниет – кез келген құлшылықтың рухы. Бүгінгі ниетіңіз тек аштыққа шыдау емес, нәпсіңізді тәрбиелеу болсын. Алғашқы күнгі қиындық – үлкен сауаптың бастамасы.",
+            link: null,
+            motivation: "Бүгінгі әрбір аштық сезімі – тозақ отынан қалқан.",
+            motivationExp: "Пайғамбарымыз (с.ғ.с): «Ораза – қалқан» деген. Қалқан жауынгерді оқтан қалай қорғаса, ораза да адамды тозақ отынан және жаман істерден солай қорғайды."
+        },
+        {
+            day: 2,
+            date: "20 Ақпан, Жұма",
+            suhur: "05:55",
+            iftar: "17:48",
+            allahName: "الرَّحِيمُ",
+            allahNameKz: "Әр-Рахим (Ерекше мейірімді)",
+            allahMeaning: "Ақыретте тек мүміндерге ғана рақым етуші.",
+            quranTitle: "Ата-анаға дұға",
+            quranText: "«Раббым! Олар мені кішкентайымда қалай мәпелеп өсірсе, Сен де оларға солай рақым ет!» (Исра сүресі, 24-аят)",
+            quranExplanation: "Ата-анаға қызмет ету және оларға дұға ету – Алланың разылығына жеткізетін ең төте жол. Олардың көзі тірісінде құрметтеу, өмірден өтсе дұғадан тастамау – перзенттік парыз.",
+            link: "https://kuran.kz/sureler/17",
+            motivation: "Жұма қабыл болсын! Бүгін көп салауат айтуды ұмытпаңыз.",
+            motivationExp: "Жұма күні айтылған салауат Пайғамбарымызға (с.ғ.с.) тікелей жеткізіледі. Бұл сіздің рухыңызды нұрландырып, берекеңізді арттырады."
+        },
+        {
+            day: 3,
+            date: "21 Ақпан, Сенбі",
+            suhur: "05:53",
+            iftar: "17:50",
+            allahName: "الْمَلِكُ",
+            allahNameKz: "Әл-Мәлик (Патша)",
+            allahMeaning: "Барлық нәрсенің шынайы иесі және билеушісі.",
+            quranTitle: "Ықылас сүресі",
+            quranText: "«Қул һу Аллаһу ахад. Аллаһус-самад. Ләм йәлид уә ләм йуләд. Уә ләм йәкул-ләһу куфууән ахад»",
+            quranExplanation: "Бұл сүре – Алланың бірлігін сипаттайтын Құранның «үштен біріне» тең сүре. Оны оқу арқылы сіз Алланың ешкімге ұқсамайтынын, тумағанын және туылмағанын мойындайсыз.",
+            link: "https://kuran.kz/sureler/112",
+            motivation: "Сабыр – ащы, бірақ жемісі тәтті.",
+            motivationExp: "Ораза кезіндегі аштыққа, шөлге және нәпсі қалауларына сабыр ету – адамның ерік-жігерін болаттай шыңдайды. Нәтижесінде сіз өз қалауларыңыздың құлы емес, қожайыны боласыз."
+        },
+        {
+            day: 4,
+            date: "22 Ақпан, Жексенбі",
+            suhur: "05:51",
+            iftar: "17:52",
+            allahName: "الْقُدُّوسُ",
+            allahNameKz: "Әл-Қуддус (Қасиетті)",
+            allahMeaning: "Барлық кемшіліктен пәк, таза.",
+            quranTitle: "Жүрек тыныштығы",
+            quranText: "«Естеріңде болсын, Алланы еске алумен жүректер тыныштық табады» (Рағыд сүресі, 28-аят)",
+            quranExplanation: "Адам жаны дүниелік нәрселермен емес, тек Жаратушысын тану және еске алу арқылы ғана шынайы тыныштық табады. Зікір – жүректің шипасы.",
+            link: "https://kuran.kz/sureler/13",
+            motivation: "Кімде-кім Рамазан айында шын иманмен ораза ұстаса, оның өткен күнәлары кешіріледі.",
+            motivationExp: "Бұл – Пайғамбарымыздың (с.ғ.с.) уәдесі. Егер сіз оразаны «ел көрсін» деп емес, шын жүрекпен Алла үшін ұстасаңыз, барлық кіші күнәларыңыз кешіріледі."
+        },
+        {
+            day: 5,
+            date: "23 Ақпан, Дүйсенбі",
+            suhur: "05:49",
+            iftar: "17:54",
+            allahName: "السَّلَامُ",
+            allahNameKz: "Әс-Сәләм (Есендік)",
+            allahMeaning: "Бейбітшілік пен амандықтың қайнар көзі.",
+            quranTitle: "Раббана дұғасы",
+            quranText: "«Раббымыз! Бізге бұл дүниеде де жақсылық бер, ақыретте де жақсылық бер және тозақ отынан сақта!»",
+            quranExplanation: "Бұл – Құрандағы ең кемел дұғалардың бірі. Біз тек ақыретті сұрап, дүниені ұмытпаймыз, немесе тек дүниені сұрап, ақыретті ұмытпаймыз. Мұсылман екі дүниенің де бақытын сұрайды.",
+            link: "https://kuran.kz/sureler/2",
+            motivation: "Жұмыстағы қиындық – сынақ. Сынаққа сабыр ету – дәрежеңізді көтереді.",
+            motivationExp: "Жұмыс барысындағы шаршау, шөлдеу – бұл сіздің ғибадатыңыздың бір бөлігі. Әрбір қиналған сәтіңіз үшін Алла сізге сауап жазады."
+        },
+        {
+            day: 6,
+            date: "24 Ақпан, Сейсенбі",
+            suhur: "05:47",
+            iftar: "17:56",
+            allahName: "الْمُؤْمِنُ",
+            allahNameKz: "Әл-Мумин (Сенім беруші)",
+            allahMeaning: "Жүректерге иман нұрын ұялатушы, қорқыныштан сақтаушы.",
+            quranTitle: "Кешірім сұрау",
+            quranText: "«Раббым, мен өзіме әділетсіздік жасадым, мені кешіре гөр!» (Қасас сүресі, 16-аят)",
+            quranExplanation: "Бұл – Мұса пайғамбардың дұғасы. Пенде болған соң қателесеміз. Ең жақсы адам – қатесіз адам емес, қатесін түсініп, тәубеге келген адам.",
+            link: "https://kuran.kz/sureler/28",
+            motivation: "Алла Тағала: «Ораза – Мен үшін, оның сыйын Өзім беремін» деген.",
+            motivationExp: "Басқа ғибадаттардың сауабы белгілі (10 еседен 700 есеге дейін), ал оразаның сауабы шексіз. Оны Алла Тағала Қиямет күні тосын сый ретінде береді."
+        },
+        {
+            day: 7,
+            date: "25 Ақпан, Сәрсенбі",
+            suhur: "05:45",
+            iftar: "17:58",
+            allahName: "الْمُهَيْمِنُ",
+            allahNameKz: "Әл-Муһәймин (Қорғаушы)",
+            allahMeaning: "Барлық нәрсені бақылаушы және үстемдік етуші.",
+            quranTitle: "Шипа дұғасы",
+            quranText: "«Уа, адамдардың Раббысы – Алла! Дертімізді алып тастап, шипа бере гөр! Шипа беруші – тек Өзіңсің. Сенің шипаңнан өзге ешқандай шипа жоқ.»",
+            quranExplanation: "Ауырып қалғанда дәрі ішумен қатар, осы дұғаны оқу керек. Себебі дәрі – себеп қана, нағыз шипаны беруші – Алла.",
+            link: null,
+            motivation: "Бір апта өтті! Ағзаңыз тазарып, рухыңыз жеңілдеуде.",
+            motivationExp: "Оразаның алғашқы күндері қиын болуы мүмкін, бірақ қазір ағзаңыз үйреніп қалды. Рухани жеңілдік физикалық әлсіздіктен басым түсуде."
+        },
+        {
+            day: 8,
+            date: "26 Ақпан, Бейсенбі",
+            suhur: "05:42",
+            iftar: "18:00",
+            allahName: "الْعَزِيزُ",
+            allahNameKz: "Әл-Азиз (Үстем)",
+            allahMeaning: "Барлығын жеңуші, теңдессіз қуат иесі.",
+            quranTitle: "Аятуль Курси",
+            quranText: "Кімде-кім әр намаздан кейін Аятуль Курсиді оқыса, оны жәннаттан тек өлім бөліп тұрады.",
+            quranExplanation: "Аятуль Курси – Құрандағы ең ұлы аят. Онда Алланың ұлылығы мен құдіреті сипатталған. Оны оқыған адам Алланың қорғауында болады.",
+            link: "https://kuran.kz/sureler/2",
+            motivation: "Жақсы сөз сөйлеңіз немесе үндемеңіз. Тіл тазалығы – оразаның көркі.",
+            motivationExp: "Ораза ауызды тек тамақтан емес, өсек пен ғайбаттан да тыю деген сөз. Жаман сөз оразаның сауабын жояды."
+        },
+        {
+            day: 9,
+            date: "27 Ақпан, Жұма",
+            suhur: "05:40",
+            iftar: "18:01",
+            allahName: "الْجَبَّارُ",
+            allahNameKz: "Әл-Жәббәр (Түзетуші)",
+            allahMeaning: "Тілегенін күштеп болса да істетуші, сынықты түзеуші.",
+            quranTitle: "Жұма сүресі",
+            quranText: "«Уа, иман келтіргендер! Жұма күні намазға шақырылғанда, Алланы зікір етуге асығыңдар...»",
+            quranExplanation: "Жұма намазы – апталық мереке. Бұл күні дүниелік істерді тоқтатып, мешітке асығу – мұсылманның міндеті.",
+            link: "https://kuran.kz/sureler/62",
+            motivation: "Кешірімді болыңыз, сонда Алла да сізді кешіреді.",
+            motivationExp: "Біреу сізді ренжітсе, оны Алла разылығы үшін кешіріңіз. Сонда Алла да сіздің қателіктеріңізді кешіреді. Кешірім – күшті адамның ісі."
+        },
+        {
+            day: 10,
+            date: "28 Ақпан, Сенбі",
+            suhur: "05:38",
+            iftar: "18:03",
+            allahName: "الْمُتَكَبِّرُ",
+            allahNameKz: "Әл-Мутәкәббир (Ұлық)",
+            allahMeaning: "Ұлықтық иесі. Барлық кемшіліктен жоғары.",
+            quranTitle: "Рахмет онкүндігі",
+            quranText: "Алғашқы онкүндік аяқталды. Бұл күндері Алланың мейірімі жауады.",
+            quranExplanation: "Рамазан үш бөліктен тұрады: алғашқы 10 күн – Алланың мейірімі (Рахмет). Сіз осы күндерді сәтті өткердіңіз, енді келесі кезеңге дайын болыңыз.",
+            link: null,
+            motivation: "Уақыт зымырап өтуде. Қалған күндерді барынша пайдалы өткізіңіз.",
+            motivationExp: "Рамазанның үштен бірі өтіп кетті. «Ертең істеймін» деген алдамшы үмітке алданбай, бүгін құлшылық жасаңыз."
+        },
+        {
+            day: 11,
+            date: "1 Наурыз, Жексенбі",
+            suhur: "05:36",
+            iftar: "18:05",
+            allahName: "الْخَالِقُ",
+            allahNameKz: "Әл-Халиқ (Жаратушы)",
+            allahMeaning: "Жоқтан бар етуші.",
+            quranTitle: "Кешірім онкүндігі",
+            quranText: "Екінші онкүндік – күнәлардың кешірілу уақыты. Көп истиғфар айтыңыз. «Астағфируллаһәл-азим уә әтубу иләйһ»",
+            quranExplanation: "Бүгіннен бастап ортаңғы 10 күн басталды. Бұл – «Мағфират» (Кешірім) күндері. Бұл күндері Алла Тағала құлдарының күнәсін ерекше көп кешіреді.",
+            link: null,
+            motivation: "Истиғфар айту – ризықты арттырады.",
+            motivationExp: "Кімде-кім кешірім сұрауды (истиғфарды) көп айтса, Алла оған тығырықтан шығар жол көрсетеді және ойламаған жерден ризық береді."
+        },
+        {
+            day: 12,
+            date: "2 Наурыз, Дүйсенбі",
+            suhur: "05:33",
+            iftar: "18:07",
+            allahName: "الْبَارِئُ",
+            allahNameKz: "Әл-Бәри (Жоқтан бар етуші)",
+            allahMeaning: "Жаратылысты үйлесімді етіп, кемшіліксіз жаратушы.",
+            quranTitle: "Сабырлық",
+            quranText: "«Шын мәнінде Алла сабыр етушілермен бірге» (Бақара сүресі, 153-аят)",
+            quranExplanation: "Өмірдегі қиындықтарға сабыр ету – Алланың жәрдеміне себеп болады. Алла сабырлыларды жақсы көреді және оларды жалғыз қалдырмайды.",
+            link: "https://kuran.kz/sureler/2",
+            motivation: "Ораза – тек ас ішпеу емес, жаман сөз, жаман ойдан тыйылу.",
+            motivationExp: "Егер адам өтірік айтуды, жаман сөз сөйлеуді қоймаса, оның ішпей-жемей аш жүргенінен Аллаға ешқандай қажеттілік жоқ."
+        },
+        {
+            day: 13,
+            date: "3 Наурыз, Сейсенбі",
+            suhur: "05:31",
+            iftar: "18:09",
+            allahName: "الْمُصَوِّرُ",
+            allahNameKz: "Әл-Мусаууир (Келбет беруші)",
+            allahMeaning: "Әр нәрсеге өзіне лайық пішін беруші.",
+            quranTitle: "Тәубе ету",
+            quranText: "«Уа, иман келтіргендер! Аллаға шынайы тәубемен тәубе етіңдер!» (Тахрим сүресі, 8-аят)",
+            quranExplanation: "Шынайы тәубе дегеніміз – жасаған күнәға қатты өкіну, оны дереу тоқтату және қайтып оралуға ниет етпеу.",
+            link: "https://kuran.kz/sureler/66",
+            motivation: "Әрбір қиындықтың артында жеңілдік бар.",
+            motivationExp: "Қиындық мәңгілік емес. Түннің артынан күн шығатыны сияқты, әр ауыртпалықтың артынан қуаныш келеді. Алла уәдесін бұзбайды."
+        },
+        {
+            day: 14,
+            date: "4 Наурыз, Сәрсенбі",
+            suhur: "05:29",
+            iftar: "18:11",
+            allahName: "الْغَفَّارُ",
+            allahNameKz: "Әл-Ғаффар (Көп кешіруші)",
+            allahMeaning: "Қайта-қайта күнә жасаса да, тәубе етушіні кешіруші.",
+            quranTitle: "Сейіт-үл истиғфар",
+            quranText: "«Аллаһуммә әнтә Рабби, лә иләһә иллә әнтә...» (Толық мағынасы: Иә Алла, Сен менің Раббымсың, Сенен басқа Тәңір жоқ. Сен мені жараттың, мен Сенің құлыңмын...).",
+            quranExplanation: "Бұл – кешірім сұрау дұғаларының төресі. Кімде-кім мұны таңертең шын сеніммен айтып, сол күні қайтыс болса, жәннаттық болады. Кешке айтып, түнде қайтыс болса да солай.",
+            link: null,
+            motivation: "Дұға – мұсылманның қаруы. Ең шынайы дұға – жасырын жасалған дұға.",
+            motivationExp: "Басқаларға көрсетпей, оңашада жасаған дұға – ең ықыласты дұға. Алла Тағала жасырын жалбарынған құлын жақсы көреді."
+        },
+        {
+            day: 15,
+            date: "5 Наурыз, Бейсенбі",
+            suhur: "05:26",
+            iftar: "18:13",
+            allahName: "الْقَهَّارُ",
+            allahNameKz: "Әл-Қаһһәр (Бағындырушы)",
+            allahMeaning: "Барлық нәрсені өз еркіне бағындырушы, жеңуші.",
+            quranTitle: "Үштен бірі",
+            quranText: "Ықылас сүресін 3 рет оқу Құранды толық оқығанмен тең.",
+            quranExplanation: "Ықылас сүресінде Алланың сипаты өте керемет баяндалғандықтан, оның мағыналық жүгі Құранның үштен біріне теңестірілген. Аз уақытта көп сауап алудың жолы.",
+            link: "https://kuran.kz/sureler/112",
+            motivation: "Рамазанның ортасы ауды. Жігеріңізді жанып, құлшылықты күшейтіңіз.",
+            motivationExp: "Рамазанның жартысы өтті. Басындағы құлшынысты жоғалтпаңыз. Нағыз жүйрік мәреге жақындағанда шабондамайды, керісінше қаттырақ жүгіреді."
+        },
+        {
+            day: 16,
+            date: "6 Наурыз, Жұма",
+            suhur: "05:24",
+            iftar: "18:15",
+            allahName: "الْوَهَّابُ",
+            allahNameKz: "Әл-Уәһһәб (Сыйлаушы)",
+            allahMeaning: "Ешбір қайтарымсыз нығмет беруші.",
+            quranTitle: "Кәһф сүресі",
+            quranText: "Жұма күні Кәһф сүресін оқу – екі жұманың арасын нұрландырады.",
+            quranExplanation: "Кәһф сүресінде адамды дүниенің фитналарынан (сынақтарынан) қорғайтын ғибраттар бар. Жұма күні оны оқу – рухани қорған.",
+            link: "https://kuran.kz/sureler/18",
+            motivation: "Алладан сұрағанда, ең жақсысын сұраңыз. Оның қазынасы таусылмайды.",
+            motivationExp: "Алладан сұрауға ұялмаңыз. Ол сұрамағанға ашуланады, сұрағанды жақсы көреді. Тіпті аяқ киіміңіздің бауы үзілсе де, Алладан сұраңыз."
+        },
+        {
+            day: 17,
+            date: "7 Наурыз, Сенбі",
+            suhur: "05:22",
+            iftar: "18:17",
+            allahName: "الرَّزَّاقُ",
+            allahNameKz: "Әр-Раззақ (Ризық беруші)",
+            allahMeaning: "Барлық тіршілік иесін азықтандырушы.",
+            quranTitle: "Ризық дұғасы",
+            quranText: "«Уа Алла! Маған халал ризық беріп, харамнан алыстат және Өз кеңшілігіңмен өзгеге мұқтаж етпе!»",
+            quranExplanation: "Халал ризық – ғибадаттың қабыл болуының кілті. Адамның жеген асы халал болмаса, оның дұғасы қабыл болмауы мүмкін.",
+            link: null,
+            motivation: "Еңбек ету – ғибадат. Отбасыңызды асырау жолындағы әр қадамыңыз сауап.",
+            motivationExp: "Мешітте отыру ғана емес, жұмыс істеп, отбасыңызға нан табу да – үлкен ғибадат. Ниетіңіз түзу болса, жұмыстағы әр сәтіңіз құлшылыққа жазылады."
+        },
+        {
+            day: 18,
+            date: "8 Наурыз, Жексенбі",
+            suhur: "05:19",
+            iftar: "18:19",
+            allahName: "الْفَتَّاحُ",
+            allahNameKz: "Әл-Фәттах (Ашушы)",
+            allahMeaning: "Жақсылық пен нығмет есіктерін ашушы.",
+            quranTitle: "Фатиха сүресі",
+            quranText: "Құранның анасы. Әр намаздың кілті. Мағынасына терең үңіліңіз.",
+            quranExplanation: "Фатиха сүресінсіз намаз болмайды. Ол – дұға, ол – мадақ, ол – сұрау. Оның мағынасын біліп оқысаңыз, намазыңыздың дәмі өзгереді.",
+            link: "https://kuran.kz/sureler/1",
+            motivation: "Күлімсіреу – сүннет. Айналаңызға шуақ шашыңыз.",
+            motivationExp: "Пайғамбарымыз (с.ғ.с.) әрдайым күлімсіреп жүретін. Бауырыңызға күлімсіреп қараудың өзі – садақа. Көңілсіздік мұсылманға жараспайды."
+        },
+        {
+            day: 19,
+            date: "9 Наурыз, Дүйсенбі",
+            suhur: "05:17",
+            iftar: "18:20",
+            allahName: "الْعَلِيمُ",
+            allahNameKz: "Әл-Алим (Бәрін білуші)",
+            allahMeaning: "Оған жасырын ешнәрсе жоқ.",
+            quranTitle: "Білім дұғасы",
+            quranText: "«Раббым, менің білімімді арттыра гөр!» (Та-һа сүресі, 114-аят)",
+            quranExplanation: "Алладан мал-дүниенің артуын емес, білімнің артуын сұрау – Құрандағы бұйрық. Себебі білімсіз жасалған құлшылықтан пайда аз.",
+            link: "https://kuran.kz/sureler/20",
+            motivation: "Бүгін бір жаман әдетіңізді тастап, бір жақсы әдет бастаңыз.",
+            motivationExp: "Рамазан – өзгеру айы. Егер осы айда өзгермесеңіз, қашан өзгересіз? Күн сайын кішкентай қадам жасаңыз."
+        },
+        {
+            day: 20,
+            date: "10 Наурыз, Сейсенбі",
+            suhur: "05:14",
+            iftar: "18:22",
+            allahName: "الْقَابِضُ",
+            allahNameKz: "Әл-Қабид (Қысушы)",
+            allahMeaning: "Қалаған құлының ризығын немесе жанын алушы.",
+            quranTitle: "Соңғы онкүндік",
+            quranText: "Ертеңнен бастап тозақтан құтылу күндері басталады. Құлшылықты үдетіңіз.",
+            quranExplanation: "Рамазанның соңғы 10 күні – ең маңызды кезең. Бұл күндері Пайғамбарымыз (с.ғ.с.) ғибадатты қатты күшейтетін. Қадір түні осы онкүндікте жасырылған.",
+            link: null,
+            motivation: "Нәтиже – соңғы амалдарға байланысты. Мәреге жақындағанда жүгірісті үдетіңіз.",
+            motivationExp: "Жарыстың тағдыры мәре сызығында шешіледі. Рамазанның соңында босаңсымаңыз, керісінше бар күшті салыңыз."
+        },
+        {
+            day: 21,
+            date: "11 Наурыз, Сәрсенбі",
+            suhur: "05:12",
+            iftar: "18:24",
+            allahName: "الْبَاسِطُ",
+            allahNameKz: "Әл-Бәсит (Кеңейтуші)",
+            allahMeaning: "Қалаған құлының ризығын немесе өмірін кеңейтуші.",
+            quranTitle: "Таһажжүд",
+            quranText: "Түннің бір уағында тұрып, екі рәкәт намаз оқу – дүние мен оның ішіндегі барлық нәрседен артық.",
+            quranExplanation: "Таһажжүд – түнде ұйқыдан тұрып оқылатын нәпіл намаз. Бұл кезде Алла мен құлдың арасында ешқандай перде болмайды. Дұғалардың қабыл болатын уақыты.",
+            link: null,
+            motivation: "Түнде Аллаға жақындау – ең үлкен бақыт.",
+            motivationExp: "Бәрі ұйықтап жатқанда, Жаратқанмен сырласу – жанға ерекше тыныштық сыйлайды. Түнгі намаз – жүректің нұры."
+        },
+        {
+            day: 22,
+            date: "12 Наурыз, Бейсенбі",
+            suhur: "05:10",
+            iftar: "18:26",
+            allahName: "الْخَافِضُ",
+            allahNameKz: "Әл-Хафид (Төмендетуші)",
+            allahMeaning: "Кәпірлер мен тәкаппарларды қор етуші.",
+            quranTitle: "Зікір",
+            quranText: "«Субханаллаһ», «Әлхамдулилләһ», «Аллаһу әкбар». Тілге жеңіл, таразыда ауыр сөздер.",
+            quranExplanation: "Алланы еске алу үшін арнайы уақыт немесе орын керек емес. Жүріп бара жатып, жұмыс істеп жатып та зікір айтуға болады. Бұл жүректі тірілтеді.",
+            link: null,
+            motivation: "Жүрегіңізді қызғаныш пен көреалмаушылықтан тазалаңыз.",
+            motivationExp: "Күншілдік – оттың отынды жегеніндей, жақсы амалдарды жойып жібереді. Жүрегіңіз таза болмаса, сыртқы амалдарыңыздың пайдасы аз."
+        },
+        {
+            day: 23,
+            date: "13 Наурыз, Жұма",
+            suhur: "05:07",
+            iftar: "18:28",
+            allahName: "الرَّافِعُ",
+            allahNameKz: "Әр-Рафиғ (Көтеруші)",
+            allahMeaning: "Мүміндердің дәрежесін көтеруші.",
+            quranTitle: "Жұма тілегі",
+            quranText: "Бұл күні дұға қабыл болатын бір сәт бар. Оны жіберіп алмаңыз.",
+            quranExplanation: "Жұма күні екі хұтбаның арасында немесе екінті мен ақшам намазының арасында дұға қабыл болатын жасырын уақыт бар. Сол сәтті іздеңіз.",
+            link: null,
+            motivation: "Алла кімге жақсылық қаласа, оны дінде ғалым (түсінігі бар) қылады.",
+            motivationExp: "Дінді түсіну – құр жаттап алу емес, оның мәнін ұғыну. Алла сізге дінді үйренуге мүмкіндік берсе, демек сізге жақсылық қалағаны."
+        },
+        {
+            day: 24,
+            date: "14 Наурыз, Сенбі",
+            suhur: "05:04",
+            iftar: "18:30",
+            allahName: "الْمُعِزُّ",
+            allahNameKz: "Әл-Муизз (Ардақтаушы)",
+            allahMeaning: "Қуат беруші, қалағанын үстем қылушы.",
+            quranTitle: "Садақа",
+            quranText: "Садақа беру мал-дүниені кемітпейді, керісінше берекесін арттырады.",
+            quranExplanation: "Садақа – бәле-жаладан сақтайды. Берген садақаңыз азайып қалған жоқ, ол сіздің ақыреттік банкіңізге сақталды. Қолда бармен бөлісу – жомарттық.",
+            link: null,
+            motivation: "Пітір садақаны беріп үлгердіңіз бе? (735 тг).",
+            motivationExp: "Пітір садақа – оразадағы кемшіліктерді толтырады және кедейлерге қуаныш сыйлайды. Оны Айт намазына дейін беріп үлгеру парыз."
+        },
+        {
+            day: 25,
+            date: "15 Наурыз, Жексенбі",
+            suhur: "05:02",
+            iftar: "18:32",
+            allahName: "الْمُذِلُّ",
+            allahNameKz: "Әл-Музилл (Қорлаушы)",
+            allahMeaning: "Дінсіздерді, тәкаппарларды қор етуші.",
+            quranTitle: "Ләйләтул Қадр",
+            quranText: "Тақ түндерді іздеңіз. Қадір түні мың айдан (83 жылдан) қайырлы.",
+            quranExplanation: "Қадір түні жасалған бір құлшылық 83 жыл тоқтаусыз жасалған ғибадатпен тең. Бұл – өмір бойғы сауапты бір түнде жинап алу мүмкіндігі.",
+            link: "https://kuran.kz/sureler/97",
+            motivation: "Бүгін Құран оқуды көбірек қолға алыңыз.",
+            motivationExp: "Қадір түні – Құран түскен түн. Бұл түнді Құранмен, намазбен, дұғамен өткізу – ең абзал амал."
+        },
+        {
+            day: 26,
+            date: "16 Наурыз, Дүйсенбі",
+            suhur: "04:59",
+            iftar: "18:34",
+            allahName: "السَّمِيعُ",
+            allahNameKz: "Әс-Сәми (Естуші)",
+            allahMeaning: "Жасырын сыбырды да, көңілдегі ойды да естуші.",
+            quranTitle: "ҚАДІР ТҮНІ (Ықтимал)",
+            quranText: "«Аллаһуммә иннәкә 'афуун тухиббул 'афуә фә'фу 'анни»\n(Уа, Алла! Сен кешірімдісің, кешіруді жақсы көресің, мені кешіре гөр!).",
+            quranExplanation: "Бұл – Қадір түнінде айтылатын ең арнайы дұға. Айша анамыз (р.а.) Пайғамбарымыздан (с.ғ.с.) сұрағанда, ол кісі осы дұғаны үйреткен. Қысқа бірақ мағынасы өте терең.",
+            link: null,
+            motivation: "Бүгін түнді ғибадатпен өткізіңіз. Тағдырыңыз жазылатын түн.",
+            motivationExp: "Бұл түні періштелер жерге түседі. Таң атқанша тыныштық пен береке орнайды. Ұйқыны қиып, Алладан рақым сұраңыз. Мүмкін бұл – сіздің соңғы мүмкіндігіңіз."
+        },
+        {
+            day: 27,
+            date: "17 Наурыз, Сейсенбі",
+            suhur: "04:57",
+            iftar: "18:36",
+            allahName: "الْبَصِيرُ",
+            allahNameKz: "Әл-Басир (Көруші)",
+            allahMeaning: "Қараңғы түндегі қара тастың үстіндегі қара құмырсқаны да көруші.",
+            quranTitle: "Шүкіршілік",
+            quranText: "«Егер шүкір етсеңдер, арттыра беремін, ал егер күпірлік етсеңдер, азабым қатты.» (Ибраһим сүресі, 7-аят)",
+            quranExplanation: "Барға қанағат етіп, шүкір айту – нығметтің артуына себеп. Шүкірсіздік – қолда бардан айырылуға әкеледі.",
+            link: "https://kuran.kz/sureler/14",
+            motivation: "Рамазанмен қоштасуға аз қалды. Соңғы күндерді бос өткізбеңіз.",
+            motivationExp: "Қонақ кетер алдында үй иесіне ерекше сый-құрмет көрсетеді. Рамазан – біздің құрметті қонағымыз. Оны лайықты түрде шығарып салайық."
+        },
+        {
+            day: 28,
+            date: "18 Наурыз, Сәрсенбі",
+            suhur: "04:54",
+            iftar: "18:37",
+            allahName: "الْحَكَمُ",
+            allahNameKz: "Әл-Хакам (Үкім беруші)",
+            allahMeaning: "Ақты қарадан айырушы, әділ қазы.",
+            quranTitle: "Қорытынды",
+            quranText: "Рамазаннан алған рухани байлықты басқа айларда да жоғалтпауға ниет етіңіз.",
+            quranExplanation: "Ораза біткенмен, құлшылық бітпейді. Рамазанда қалыптасқан жақсы әдеттерді (намаз, садақа, көркем мінез) өмір бойы сақтап қалуға тырысыңыз.",
+            link: null,
+            motivation: "Ең жақсы амал – аз болса да, тұрақты жасалған амал.",
+            motivationExp: "Бір ай ғана құлшылық етіп, кейін тастап кету дұрыс емес. Аз да болса, үзіліссіз жасалған іс Аллаға сүйкімдірек."
+        },
+        {
+            day: 29,
+            date: "19 Наурыз, Бейсенбі",
+            suhur: "04:52",
+            iftar: "18:39",
+            allahName: "الْعَدْلُ",
+            allahNameKz: "Әл-Адл (Әділ)",
+            allahMeaning: "Ешкімге титтей де әділетсіздік жасамайды.",
+            quranTitle: "АЙТ ҚАБЫЛ БОЛСЫН!",
+            quranText: "«Күллі мұсылман үмметінің ұлық мерекесі – Ораза айт құтты болсын! Алла Тағала ұстаған оразаларыңызды, жасаған дұға-тілектеріңізді қабыл етіп, екі дүниенің бақытын нәсіп етсін!»",
+            quranExplanation: "Айт күні – қуаныш күні. Бұл күні ренжіскендер татуласып, туыстар бір-бірін құттықтайды. Ауыз бекітілмейді.",
+            link: null,
+            motivation: "Бүгін – жеңіс күні. Нәпсісін жеңгендер үшін үлкен мейрам.",
+            motivationExp: "30 күн бойы өз нәпсісімен күресіп, жеңіске жеткен мұсылман үшін бүгін нағыз той. Алла баршамыздың жүзімізді жарық етсін! Айт мүбәрак!"
+        }
+    ];
+
+    let currentDayIndex = 0;
+
+    function initDate() {
+        const today = new Date();
+        const ramadanStart = new Date('2026-02-19');
+        const ramadanEnd = new Date('2026-03-19');
+
+        if (today >= ramadanStart && today <= ramadanEnd) {
+            const diffTime = Math.abs(today - ramadanStart);
+            const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24)); 
+            currentDayIndex = diffDays - 1; 
+        } else {
+            // Рамазаннан тыс уақытта 1-күнді көрсету
+            currentDayIndex = 0;
+        }
+        
+        if (currentDayIndex < 0) currentDayIndex = 0;
+        if (currentDayIndex >= ramadanData.length) currentDayIndex = 0;
+
+        renderDay(currentDayIndex);
+    }
+
+    function renderDay(index) {
+        const data = ramadanData[index];
+        const card = document.getElementById('cardContent');
+        const body = document.body;
+        const appTitle = document.getElementById('appTitle');
+
+        // Reset Styles
+        body.classList.remove('laylat-theme', 'eid-theme');
+        appTitle.innerText = "Рамазан 2026";
+        
+        // Apply Special Themes
+        if (data.day === 26) {
+            body.classList.add('laylat-theme');
+            appTitle.innerText = "✨ Қадір Түні ✨";
+        } else if (data.day === 29) {
+            body.classList.add('eid-theme');
+            appTitle.innerText = "🌙 Ораза Айт";
+        }
+
+        // Reset animation
+        card.style.animation = 'none';
+        card.offsetHeight; /* trigger reflow */
+        card.style.animation = 'slideUp 0.4s ease-out';
+
+        document.getElementById('dayTitle').innerText = data.day + "-күн";
+        document.getElementById('prevBtn').disabled = (index === 0);
+        document.getElementById('nextBtn').disabled = (index === ramadanData.length - 1);
+
+        const linkHtml = data.link ? `
+            <a href="${data.link}" target="_blank" class="icon-btn" title="Түпнұсқаны оқу">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                    <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                </svg>
+            </a>` : '';
+
+        // Түсіндірме бар ма?
+        const hasQuranExp = data.quranExplanation ? `<div class="read-more-hint">🔍 Толығырақ оқу үшін басыңыз</div>` : '';
+        const hasMotivExp = data.motivationExp ? `<div class="read-more-hint">🔍 Толығырақ оқу үшін басыңыз</div>` : '';
+
+        card.innerHTML = `
+            <div class="card">
+                <div class="date-text">${data.date}</div>
+                
+                <div class="timing-grid">
+                    <div class="time-box" onclick="openExplanation('suhur')">
+                        <span class="time-label">Таң</span>
+                        <div class="time-value">${data.suhur}</div>
+                        <span class="time-sublabel">(Сәресі)</span>
+                        <svg class="tap-icon" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10" /></svg>
+                    </div>
+                    <div class="time-box" onclick="openExplanation('iftar')">
+                        <span class="time-label">Ақшам</span>
+                        <div class="time-value">${data.iftar}</div>
+                        <span class="time-sublabel">(Ауызашар)</span>
+                        <svg class="tap-icon" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10" /></svg>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <div class="section-header">
+                        <svg class="section-icon" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zm0 9l2.5-1.25L12 8.5l-2.5 1.25L12 11zm0 2.5l-5-2.5-5 2.5L12 22l10-8.5-5-2.5-5 2.5z"/></svg>
+                        <span class="section-title">Алланың көркем есімі</span>
+                    </div>
+                    <div class="allah-box">
+                        <div class="allah-arabic">${data.allahName}</div>
+                        <div class="allah-kazakh">${data.allahNameKz}</div>
+                        <div class="allah-desc">${data.allahMeaning}</div>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <div class="section-header">
+                        <svg class="section-icon" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                        <span class="section-title">Бүгінгі дұға / Аят</span>
+                    </div>
+                    <div class="content-box" onclick="openExplanation('quran', ${index})">
+                        <span class="content-title">${data.quranTitle}</span>
+                        <span class="content-text">${data.quranText}</span>
+                        ${hasQuranExp}
+                        
+                        <div class="actions-row" onclick="event.stopPropagation()">
+                            ${linkHtml}
+                            <button class="icon-btn" onclick="copyText('${data.quranText.replace(/'/g, "\\'").replace(/\n/g, "\\n")}')" title="Көшіру">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section" style="margin-bottom:0">
+                    <div class="section-header">
+                        <svg class="section-icon" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <span class="section-title">Күннің хикметі</span>
+                    </div>
+                    <div class="quote-box" onclick="openExplanation('motivation', ${index})">
+                        <div class="quote-text">${data.motivation}</div>
+                        ${hasMotivExp ? '<div class="read-more-hint" style="color:rgba(255,255,255,0.8)">🔍 Толығырақ...</div>' : ''}
+                        
+                        <div class="quote-actions" onclick="event.stopPropagation()">
+                            <button class="icon-btn-white" onclick="copyText('${data.motivation.replace(/'/g, "\\'")}')" title="Көшіру">
+                                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        `;
+    }
+
+    function changeDay(step) {
+        const newIndex = currentDayIndex + step;
+        if (newIndex >= 0 && newIndex < ramadanData.length) {
+            currentDayIndex = newIndex;
+            renderDay(currentDayIndex);
+        }
+    }
+
+    // Modal Logic Updated for Explanations
+    function openExplanation(type, index) {
+        const overlay = document.getElementById('modalOverlay');
+        const title = document.getElementById('modalTitle');
+        const arabic = document.getElementById('modalArabic');
+        const text = document.getElementById('modalText');
+        const explanation = document.getElementById('modalExplanation');
+        
+        let content = {};
+        let data = (typeof index !== 'undefined') ? ramadanData[index] : null;
+
+        if (type === 'suhur') {
+            content = { 
+                title: SUHUR_DUA.title, 
+                arabic: SUHUR_DUA.arabic, 
+                text: SUHUR_DUA.kazakh,
+                exp: SUHUR_DUA.explanation
+            };
+        } else if (type === 'iftar') {
+            content = { 
+                title: IFTAR_DUA.title, 
+                arabic: IFTAR_DUA.arabic, 
+                text: IFTAR_DUA.kazakh,
+                exp: IFTAR_DUA.explanation
+            };
+        } else if (type === 'quran' && data) {
+            content = {
+                title: data.quranTitle,
+                arabic: "", // Кейбір жерде арабша жоқ болуы мүмкін
+                text: data.quranText,
+                exp: data.quranExplanation
+            };
+        } else if (type === 'motivation' && data) {
+            content = {
+                title: "Күннің хикметі",
+                arabic: "",
+                text: data.motivation,
+                exp: data.motivationExp
+            };
+        }
+
+        title.innerText = content.title;
+        arabic.innerText = content.arabic;
+        text.innerText = content.text;
+        
+        // Түсіндірме бар болса ғана көрсету
+        if (content.exp) {
+            explanation.style.display = 'block';
+            explanation.innerText = content.exp;
+        } else {
+            explanation.style.display = 'none';
+        }
+        
+        overlay.classList.add('active');
+    }
+
+    function closeModal() {
+        document.getElementById('modalOverlay').classList.remove('active');
+    }
+
+    function copyText(text) {
+        navigator.clipboard.writeText(text).then(() => {
+            showToast();
+        }).catch(err => {
+            const textArea = document.createElement("textarea");
+            textArea.value = text;
+            document.body.appendChild(textArea);
+            textArea.select();
+            document.execCommand("Copy");
+            textArea.remove();
+            showToast();
+        });
+    }
+
+    function showToast() {
+        const toast = document.getElementById("toast");
+        toast.className = "show";
+        setTimeout(function(){ toast.className = toast.className.replace("show", ""); }, 3000);
+    }
+
+    initDate(); 
+
+</script>
+
+</body>
+</html>
